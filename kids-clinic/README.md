@@ -55,4 +55,4 @@ For testing purposes during development, you can use the following credentials t
 
 ## 📝 License
 
-This project is proprietary and intended for private use by the authorized clinic administration.
+All rights reserved. The code is here to read, not to use. See [LICENSE](../LICENSE).
